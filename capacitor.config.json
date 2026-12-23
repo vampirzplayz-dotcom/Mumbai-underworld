@@ -1,0 +1,8 @@
+{
+  "appId": "com.mumbaiunderworld.game",
+  "appName": "Mumbai Underworld",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
